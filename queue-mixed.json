@@ -189,14 +189,14 @@
   "order": 12,
   "dueAt": "2026-12-19T19:00:00+11:00",
   "kind": "reel",
-  "ref": "V02",
+  "ref": "reels/b",
   "type": "reel",
-  "text": "How it starts: a cloud, a cart, and one empty windowsill. 🛒\n\nThe first half minute of Growing Places, a little plant shop in pixels.\n\nOn the App Store, no ads and no accounts. Link in bio 🪴\n\n#cozygames #cozygaming #iphonegames #houseplants",
+  "text": "It starts on a windowsill. 🪴\n\nWindowsill Stall, Market Stall, Corner Shop, Greenhouse, Conservatory. Then Uncle Marc packs the cart and it's on to the next town.\n\nIt's on the App Store for iPhone, with no ads. Link in bio 🌿\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "videos/02-how-it-starts/video.mp4",
-    "coverAt": 12,
-    "cover": "videos/02-how-it-starts/cover.jpg"
+    "file": "videos/21-it-starts-on-a-windowsill/video.mp4",
+    "coverAt": 1.0,
+    "cover": "videos/21-it-starts-on-a-windowsill/cover.jpg"
    }
   ],
   "ai": false
@@ -281,14 +281,14 @@
   "order": 17,
   "dueAt": "2026-12-26T19:00:00+11:00",
   "kind": "reel",
-  "ref": "V03",
+  "ref": "reels/c",
   "type": "reel",
-  "text": "\"I forget to water. Every. Single. Time.\" 💧\n\nEvery customer in Growing Places wants a plant that suits them. This one goes home with a ZZ plant: its rhizome stores water, so it shrugs off weeks without a drink.\n\nFind it on the App Store, link in bio. No ads ✨\n\n#cozygames #cozygaming #iphonegames #houseplants",
+  "text": "\"My flat gets about four minutes of sun.\" 🌱\n\nEvery customer in Growing Places wants a plant that suits them. This one goes home with a ZZ plant, which copes with a dim room.\n\nFind it on the App Store for iPhone, link in bio. No ads ✨\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "videos/03-a-perfect-match/video.mp4",
-    "coverAt": 4.5,
-    "cover": "videos/03-a-perfect-match/cover.jpg"
+    "file": "videos/22-four-minutes-of-sun/video.mp4",
+    "coverAt": 0.8,
+    "cover": "videos/22-four-minutes-of-sun/cover.jpg"
    }
   ],
   "ai": false
@@ -373,14 +373,14 @@
   "order": 22,
   "dueAt": "2027-01-02T19:00:00+11:00",
   "kind": "reel",
-  "ref": "V04",
+  "ref": "reels/d",
   "type": "reel",
-  "text": "You can pet the cat. 🐱\n\nThis is Moss. Moss never nibbles the stock. Real cats might, which is why every plant in Growing Places says whether it is safe for pets.\n\nFree to start, no ads. App Store link in bio 🌱\n\n#cozygames #cozygaming #iphonegames #houseplants",
+  "text": "Yes, you can pet the cat. 🐱\n\nThis is Moss. Moss never nibbles the stock. Real cats might, which is why every plant in Growing Places says whether it is safe for pets.\n\nIt's on the App Store for iPhone, with no ads. Link in bio 🌿\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "videos/04-moss/video.mp4",
-    "coverAt": 2.2,
-    "cover": "videos/04-moss/cover.jpg"
+    "file": "videos/23-yes-you-can-pet-the-cat/video.mp4",
+    "coverAt": 0.9,
+    "cover": "videos/23-yes-you-can-pet-the-cat/cover.jpg"
    }
   ],
   "ai": false
@@ -457,14 +457,14 @@
   "order": 27,
   "dueAt": "2027-01-09T19:00:00+11:00",
   "kind": "reel",
-  "ref": "V05",
+  "ref": "reels/f",
   "type": "reel",
-  "text": "Moving day. Everything goes on the cart, the cat included. 🐱\n\nWhen the shop in Little Dibbling is as big as it gets, Uncle Marc packs up and it's on to Pottsworth. 2300 people. Mind the kilns.\n\nIt's on the App Store, no ads. Link in bio 🌿\n\n#cozygames #cozygaming #iphonegames #houseplants",
+  "text": "Rain on the window, and nowhere to be. 🌧️\n\nAn evening in Dampton-on-Drizzle, the fourth town in Growing Places. 4100 people. It'll clear up by Thursday. Sound on for the rain.\n\nFind it on the App Store for iPhone, link in bio. No ads ✨\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "videos/05-moving-day/video.mp4",
-    "coverAt": 9,
-    "cover": "videos/05-moving-day/cover.jpg"
+    "file": "videos/24-rain-on-the-window/video.mp4",
+    "coverAt": 0.9,
+    "cover": "videos/24-rain-on-the-window/cover.jpg"
    }
   ],
   "ai": false
@@ -549,14 +549,14 @@
   "order": 32,
   "dueAt": "2027-01-16T19:00:00+11:00",
   "kind": "reel",
-  "ref": "V06",
+  "ref": "reels/g",
   "type": "reel",
-  "text": "New plant day. 🪴\n\nThe peace lily arrives at the Corner Shop. There are 36 plants to find in Growing Places, each with its care and a few facts worth knowing.\n\nOn the App Store, no ads and no accounts. Link in bio 🪴\n\n#cozygames #cozygaming #iphonegames #houseplants",
+  "text": "Little things in Growing Places. ✨\n\nThe sky in the shop follows your phone's clock. You can pet the cat. Every plant fact says where it came from. A wrong answer to Sal's quiz still pays a little. And not one ad.\n\nIt's on the App Store for iPhone. Link in bio 🌿\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "videos/06-a-new-plant/video.mp4",
-    "coverAt": 5.5,
-    "cover": "videos/06-a-new-plant/cover.jpg"
+    "file": "videos/25-little-things/video.mp4",
+    "coverAt": 0.6,
+    "cover": "videos/25-little-things/cover.jpg"
    }
   ],
   "ai": false
