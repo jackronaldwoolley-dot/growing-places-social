@@ -380,13 +380,13 @@
   "order": 23,
   "dueAt": "2026-12-24T07:30:00+11:00",
   "kind": "screens",
-  "ref": "screens-04-travel-and-show-day",
+  "ref": "screens-06-christmas",
   "type": "post",
-  "text": "Pack the cart. Take the long way round. 🗺️\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #iphonegames #indiegames",
+  "text": "Merry Christmas from Uncle Marc. 🎄\n\nHis card's in the window, and there are lights along every shelf. They stay up until the end of December.\n\nGrowing Places is my little plant shop game. Free to start, no ads. App Store link in bio 🌱\n\n#cozygames #cozygaming #christmasgames #houseplants",
   "media": [
    {
-    "file": "screens/04-travel-and-show-day.jpg",
-    "alt": "Two phone screenshots of Growing Places: the globe of towns, and the Show Day screen."
+    "file": "screens/06-christmas.jpg",
+    "alt": "Two phone screenshots of Growing Places at Christmas, under the words Merry Christmas from Uncle Marc: the plant shop with a wreath in the window, a poinsettia and lights along the shelves, and Uncle Marc's card with a Christmas tree on it."
    }
   ],
   "ai": false
@@ -394,21 +394,17 @@
  {
   "order": 24,
   "dueAt": "2026-12-24T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 20,
+  "kind": "photo",
+  "ref": "photo-10-first-person",
   "type": "post",
-  "text": "Good mates share cuttings. 🌱\n\nNew customer 🛍️ \"I want one I can grow cuttings from for my mates.\"\n\nWhat would you sell them? Wax plant, polka dot plant or peace lily? Swipe for the answer ✨\n\nThis is the shop counter in Growing Places, where getting it right earns a tip 💰 It's on the App Store, no ads. Link in bio 🌿\n\nSources: UW-Madison Extension; RHS; NC State Extension.\n\n#houseplants #plantcare #polkadotplant #cozygames",
+  "text": "Merry Christmas. The dishes can wait. 🎄\n\nOn the App Store, no ads and no accounts. Link in bio 🪴 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames #christmasnight",
   "media": [
    {
-    "file": "posts/020-customer-sharer-1/1.jpg",
-    "alt": "Pixel art of a customer in the plant shop saying: \"I want one I can grow cuttings from for my mates.\" Three plants on the shelf: Wax plant, Polka dot plant and Peace lily. What would you sell them?"
-   },
-   {
-    "file": "posts/020-customer-sharer-1/2.jpg",
-    "alt": "The answer: Polka dot plant. Easy to grow new plants from. Source: UW-Madison Extension. Wax plant: flowers indoors; happiest in humid air. Source: RHS; NC State Extension. Peace lily: copes with a dim room; flowers indoors. Source: NC State Extension; RHS."
+    "file": "photos-feed/10-first-person.jpg",
+    "alt": "A first-person view over a patterned blanket of two hands holding a phone that shows the game's Show Day screen, a cup of tea and a plant on a coffee table in warm evening light."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 25,
@@ -543,17 +539,17 @@
  {
   "order": 32,
   "dueAt": "2026-12-28T19:00:00+11:00",
-  "kind": "photo",
-  "ref": "photo-10-first-person",
+  "kind": "screens",
+  "ref": "screens-04-travel-and-show-day",
   "type": "post",
-  "text": "Blanket on, shoes off, world off. 🧦\n\nOn the App Store, no ads and no accounts. Link in bio 🪴 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames",
+  "text": "Pack the cart. Take the long way round. 🗺️\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #iphonegames #indiegames",
   "media": [
    {
-    "file": "photos-feed/10-first-person.jpg",
-    "alt": "A first-person view over a patterned blanket of two hands holding a phone that shows the game's Show Day screen, a cup of tea and a plant on a coffee table in warm evening light."
+    "file": "screens/04-travel-and-show-day.jpg",
+    "alt": "Two phone screenshots of Growing Places: the globe of towns, and the Show Day screen."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 33,
@@ -810,13 +806,17 @@
   "order": 47,
   "dueAt": "2027-01-05T07:30:00+11:00",
   "kind": "pixel",
-  "ref": 49,
+  "ref": 20,
   "type": "post",
-  "text": "💌 Greetings from Sunnybottom. 1800 people. Bring a hat.\n\nSunnybottom likes a plant that takes some direct sun.\n\nTown three of nine in Growing Places 🗺️ Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames #houseplants",
+  "text": "Good mates share cuttings. 🌱\n\nNew customer 🛍️ \"I want one I can grow cuttings from for my mates.\"\n\nWhat would you sell them? Wax plant, polka dot plant or peace lily? Swipe for the answer ✨\n\nThis is the shop counter in Growing Places, where getting it right earns a tip 💰 It's on the App Store, no ads. Link in bio 🌿\n\nSources: UW-Madison Extension; RHS; NC State Extension.\n\n#houseplants #plantcare #polkadotplant #cozygames",
   "media": [
    {
-    "file": "posts/049-postcard-sunnybottom/1.jpg",
-    "alt": "A pixel art postcard from Sunnybottom showing its town square. 1800 people. Bring a hat. Town three of nine."
+    "file": "posts/020-customer-sharer-1/1.jpg",
+    "alt": "Pixel art of a customer in the plant shop saying: \"I want one I can grow cuttings from for my mates.\" Three plants on the shelf: Wax plant, Polka dot plant and Peace lily. What would you sell them?"
+   },
+   {
+    "file": "posts/020-customer-sharer-1/2.jpg",
+    "alt": "The answer: Polka dot plant. Easy to grow new plants from. Source: UW-Madison Extension. Wax plant: flowers indoors; happiest in humid air. Source: RHS; NC State Extension. Peace lily: copes with a dim room; flowers indoors. Source: NC State Extension; RHS."
    }
   ],
   "ai": false
@@ -4677,6 +4677,21 @@
    {
     "file": "posts/272-customer-dim-flat-7/2.jpg",
     "alt": "The answer: Pothos. Copes with a dim room. Source: NC State Extension. Ponytail palm: full sun or a sunny window. Source: NC State Extension. Christmas cactus: bright, indirect light. Source: RHS."
+   }
+  ],
+  "ai": false
+ },
+ {
+  "order": 247,
+  "dueAt": "2027-04-15T07:30:00+10:00",
+  "kind": "pixel",
+  "ref": 49,
+  "type": "post",
+  "text": "💌 Greetings from Sunnybottom. 1800 people. Bring a hat.\n\nSunnybottom likes a plant that takes some direct sun.\n\nTown three of nine in Growing Places 🗺️ Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames #houseplants",
+  "media": [
+   {
+    "file": "posts/049-postcard-sunnybottom/1.jpg",
+    "alt": "A pixel art postcard from Sunnybottom showing its town square. 1800 people. Bring a hat. Town three of nine."
    }
   ],
   "ai": false
