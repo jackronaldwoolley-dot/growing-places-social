@@ -394,17 +394,21 @@
  {
   "order": 24,
   "dueAt": "2026-12-24T19:00:00+11:00",
-  "kind": "photo",
-  "ref": "photo-10-first-person",
+  "kind": "pixel",
+  "ref": 20,
   "type": "post",
-  "text": "Merry Christmas. The dishes can wait. 🎄\n\nOn the App Store, no ads and no accounts. Link in bio 🪴 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames #christmasnight",
+  "text": "Merry Christmas. Cuttings count as presents. 🎄\n\nNew customer 🛍️ \"I want one I can grow cuttings from for my mates.\"\n\nWhat would you sell them? Wax plant, polka dot plant or peace lily? Swipe for the answer ✨\n\nThis is the shop counter in Growing Places, where getting it right earns a tip 💰 It's on the App Store, no ads. Link in bio 🌿\n\nSources: UW-Madison Extension; RHS; NC State Extension.\n\n#houseplants #plantcare #polkadotplant #cozygames",
   "media": [
    {
-    "file": "photos-feed/10-first-person.jpg",
-    "alt": "A first-person view over a patterned blanket of two hands holding a phone that shows the game's Show Day screen, a cup of tea and a plant on a coffee table in warm evening light."
+    "file": "posts/020-customer-sharer-1/1.jpg",
+    "alt": "Pixel art of a customer in the plant shop saying: \"I want one I can grow cuttings from for my mates.\" Three plants on the shelf: Wax plant, Polka dot plant and Peace lily. What would you sell them?"
+   },
+   {
+    "file": "posts/020-customer-sharer-1/2.jpg",
+    "alt": "The answer: Polka dot plant. Easy to grow new plants from. Source: UW-Madison Extension. Wax plant: flowers indoors; happiest in humid air. Source: RHS; NC State Extension. Peace lily: copes with a dim room; flowers indoors. Source: NC State Extension; RHS."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 25,
@@ -443,17 +447,17 @@
  {
   "order": 27,
   "dueAt": "2026-12-26T07:30:00+11:00",
-  "kind": "pixel",
-  "ref": 17,
+  "kind": "photo",
+  "ref": "photo-11-still-life",
   "type": "post",
-  "text": "Moss has inspected the prayer plant. 🐱\n\nSafe for the cat? Prayer plant: yes. 😺\n\nThe ASPCA lists 'prayer plant' (filed under Calathea insignis) as non-toxic to cats and dogs.\n\nMoss runs the shop floor in Growing Places and checks the shelves, so we do too 🐱 Free to start, no ads. App Store link in bio 🌱\n\nSources: ASPCA; UF/IFAS Extension.\n\n#petsafeplants #prayerplant #houseplants #cozygames",
+  "text": "Sharp wit, soft light. 🌵\n\nGrowing Places is a little plant shop game I make. Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #houseplants #windowsill",
   "media": [
    {
-    "file": "posts/017-safe-for-the-cat-prayer-plant/1.jpg",
-    "alt": "Safe for the cat? Prayer Plant: Yes. The ASPCA lists 'prayer plant' (filed under Calathea insignis) as non-toxic to cats and dogs. Sources: ASPCA, UF/IFAS Extension."
+    "file": "photos-feed/11-still-life.jpg",
+    "alt": "A phone showing the Growing Places title screen leans against a stack of books on a sunny windowsill, with a cactus, a string of pearls and a snake plant in terracotta pots."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 28,
@@ -539,14 +543,18 @@
  {
   "order": 32,
   "dueAt": "2026-12-28T19:00:00+11:00",
-  "kind": "screens",
-  "ref": "screens-04-travel-and-show-day",
+  "kind": "pixel",
+  "ref": 32,
   "type": "post",
-  "text": "Pack the cart. Take the long way round. 🗺️\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #iphonegames #indiegames",
+  "text": "Subtle is not on the list. 🍃\n\n\"I want big, show-off leaves.\" 🪴\n\nWhich one would you hand over? Polka dot plant, rattlesnake plant or burro's tail? Pick one, then swipe 👇\n\nIn Growing Places you match each customer with a plant that suits them. Get it right and they tip. It's on the App Store, no ads. Link in bio 🌿\n\nSources: NC State Extension; RHS; UW-Madison Extension.\n\n#houseplants #plantcare #rattlesnakeplant #cozygames",
   "media": [
    {
-    "file": "screens/04-travel-and-show-day.jpg",
-    "alt": "Two phone screenshots of Growing Places: the globe of towns, and the Show Day screen."
+    "file": "posts/032-customer-show-off-1/1.jpg",
+    "alt": "Pixel art of a customer in the plant shop saying: \"I want big, show-off leaves.\" Three plants on the shelf: Polka dot plant, Rattlesnake plant and Burro's tail. What would you sell them?"
+   },
+   {
+    "file": "posts/032-customer-show-off-1/2.jpg",
+    "alt": "The answer: Rattlesnake plant. Big, show-off leaves. Source: NC State Extension. Polka dot plant: happiest in humid air; easy to grow new plants from. Source: RHS; UW-Madison Extension. Burro's tail: forgives a forgotten watering; easy to grow new plants from. Source: NC State Extension."
    }
   ],
   "ai": false
@@ -554,21 +562,17 @@
  {
   "order": 33,
   "dueAt": "2026-12-29T07:30:00+11:00",
-  "kind": "pixel",
-  "ref": 26,
+  "kind": "photo",
+  "ref": "photo-08-wide-room",
   "type": "post",
-  "text": "For the fern people. 🌿\n\nTrue or false? A maidenhair fern likes to dry out between drinks. 🤔\n\nPick one before you swipe 👇\n\nSal asks these over the counter in Growing Places, and a wrong guess costs you nothing. Find it on the App Store, link in bio. No ads ✨\n\nSource: NC State Extension.\n\n#houseplants #plantfacts #maidenhairfern #cozygames",
+  "text": "Plenty of room for one more. 🪴\n\nFree to start, no ads. App Store link in bio 🌱\n\n#cozygames #cozyhome #houseplants",
   "media": [
    {
-    "file": "posts/026-true-or-false-maidenhair-dry/1.jpg",
-    "alt": "True or false? A maidenhair fern likes to dry out between drinks."
-   },
-   {
-    "file": "posts/026-true-or-false-maidenhair-dry/2.jpg",
-    "alt": "False. Its roots should never be allowed to dry out. Source: NC State Extension."
+    "file": "photos-feed/08-wide-room.jpg",
+    "alt": "A wide view of a living room crowded with plants, a tall window and shelves, with a small figure in an armchair looking at a phone under a warm lamp."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 34,
@@ -611,17 +615,17 @@
  {
   "order": 36,
   "dueAt": "2026-12-30T19:00:00+11:00",
-  "kind": "photo",
-  "ref": "photo-04-bed-evening",
+  "kind": "pixel",
+  "ref": 49,
   "type": "post",
-  "text": "Just one more customer. (Famous last words.) 🌙\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames",
+  "text": "💌 Greetings from Sunnybottom. 1800 people. Bring a hat.\n\nSunnybottom likes a plant that takes some direct sun.\n\nTown three of nine in Growing Places 🗺️ Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames #houseplants",
   "media": [
    {
-    "file": "photos-feed/04-bed-evening.jpg",
-    "alt": "A young man in a grey hoodie lies in bed with a sleeping tabby cat, holding a phone that shows the game in the warm light of a bedside lamp."
+    "file": "posts/049-postcard-sunnybottom/1.jpg",
+    "alt": "A pixel art postcard from Sunnybottom showing its town square. 1800 people. Bring a hat. Town three of nine."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 37,
@@ -687,36 +691,36 @@
  {
   "order": 40,
   "dueAt": "2027-01-01T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 32,
+  "kind": "photo",
+  "ref": "photo-10-first-person",
   "type": "post",
-  "text": "Subtle is not on the list. 🍃\n\n\"I want big, show-off leaves.\" 🪴\n\nWhich one would you hand over? Polka dot plant, rattlesnake plant or burro's tail? Pick one, then swipe 👇\n\nIn Growing Places you match each customer with a plant that suits them. Get it right and they tip. It's on the App Store, no ads. Link in bio 🌿\n\nSources: NC State Extension; RHS; UW-Madison Extension.\n\n#houseplants #plantcare #rattlesnakeplant #cozygames",
+  "text": "Blanket on, shoes off, world off. 🧦\n\nOn the App Store, no ads and no accounts. Link in bio 🪴 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames",
   "media": [
    {
-    "file": "posts/032-customer-show-off-1/1.jpg",
-    "alt": "Pixel art of a customer in the plant shop saying: \"I want big, show-off leaves.\" Three plants on the shelf: Polka dot plant, Rattlesnake plant and Burro's tail. What would you sell them?"
-   },
-   {
-    "file": "posts/032-customer-show-off-1/2.jpg",
-    "alt": "The answer: Rattlesnake plant. Big, show-off leaves. Source: NC State Extension. Polka dot plant: happiest in humid air; easy to grow new plants from. Source: RHS; UW-Madison Extension. Burro's tail: forgives a forgotten watering; easy to grow new plants from. Source: NC State Extension."
+    "file": "photos-feed/10-first-person.jpg",
+    "alt": "A first-person view over a patterned blanket of two hands holding a phone that shows the game's Show Day screen, a cup of tea and a plant on a coffee table in warm evening light."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 41,
   "dueAt": "2027-01-02T07:30:00+11:00",
-  "kind": "photo",
-  "ref": "photo-12-two-friends",
+  "kind": "pixel",
+  "ref": 46,
   "type": "post",
-  "text": "Friends help you branch out. 🌥️\n\nFree to start, no ads. App Store link in bio 🌱\n\n#cozygames #iphonegames #indiegames",
+  "text": "Bulb season trivia. 🌷\n\nTrue or false? The bulb sold as amaryllis is really a Hippeastrum. 🤔\n\nPick one before you swipe 👇\n\nSal does the asking in Growing Places. A wrong answer still teaches you something. Find it on the App Store, link in bio. No ads ✨\n\nSource: UW-Madison Extension.\n\n#houseplants #plantfacts #amaryllis #cozygames",
   "media": [
    {
-    "file": "photos-feed/12-two-friends.jpg",
-    "alt": "Two friends in a yellow raincoat and a charcoal jumper sit close on a park bench, laughing as they look at one phone showing the game."
+    "file": "posts/046-true-or-false-amaryllis-name/1.jpg",
+    "alt": "True or false? The bulb sold as amaryllis is really a Hippeastrum."
+   },
+   {
+    "file": "posts/046-true-or-false-amaryllis-name/2.jpg",
+    "alt": "True. True amaryllis are a different plant, from South Africa. Source: UW-Madison Extension."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 42,
@@ -805,21 +809,17 @@
  {
   "order": 47,
   "dueAt": "2027-01-05T07:30:00+11:00",
-  "kind": "pixel",
-  "ref": 20,
+  "kind": "photo",
+  "ref": "photo-03-train-window",
   "type": "post",
-  "text": "Good mates share cuttings. 🌱\n\nNew customer 🛍️ \"I want one I can grow cuttings from for my mates.\"\n\nWhat would you sell them? Wax plant, polka dot plant or peace lily? Swipe for the answer ✨\n\nThis is the shop counter in Growing Places, where getting it right earns a tip 💰 It's on the App Store, no ads. Link in bio 🌿\n\nSources: UW-Madison Extension; RHS; NC State Extension.\n\n#houseplants #plantcare #polkadotplant #cozygames",
+  "text": "Commute: survived. Leaf: intact. 🚆🌿\n\nGrowing Places is a little plant shop game I make. Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames",
   "media": [
    {
-    "file": "posts/020-customer-sharer-1/1.jpg",
-    "alt": "Pixel art of a customer in the plant shop saying: \"I want one I can grow cuttings from for my mates.\" Three plants on the shelf: Wax plant, Polka dot plant and Peace lily. What would you sell them?"
-   },
-   {
-    "file": "posts/020-customer-sharer-1/2.jpg",
-    "alt": "The answer: Polka dot plant. Easy to grow new plants from. Source: UW-Madison Extension. Wax plant: flowers indoors; happiest in humid air. Source: RHS; NC State Extension. Peace lily: copes with a dim room; flowers indoors. Source: NC State Extension; RHS."
+    "file": "photos-feed/03-train-window.jpg",
+    "alt": "A woman in a green raincoat sits by a train window looking at a phone that shows the game, a canvas tote bag with a small fern in it beside her."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 48,
@@ -889,17 +889,17 @@
  {
   "order": 51,
   "dueAt": "2027-01-07T07:30:00+11:00",
-  "kind": "photo",
-  "ref": "photo-03-train-window",
+  "kind": "pixel",
+  "ref": 37,
   "type": "post",
-  "text": "Commute: survived. Leaf: intact. 🚆🌿\n\nGrowing Places is a little plant shop game I make. Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames",
+  "text": "Elegant, and allowed near the cat. 😺\n\nIs moth orchid safe for the cat? Yes. 😺\n\nThe ASPCA lists moth orchids as non-toxic to cats and dogs.\n\nMoss is the shop cat in Growing Places, so this question comes up a lot 🐾 It's on the App Store, no ads. Link in bio 🌿\n\nSources: ASPCA.\n\n#catsafeplants #houseplants #mothorchid #cozygames",
   "media": [
    {
-    "file": "photos-feed/03-train-window.jpg",
-    "alt": "A woman in a green raincoat sits by a train window looking at a phone that shows the game, a canvas tote bag with a small fern in it beside her."
+    "file": "posts/037-safe-for-the-cat-moth-orchid/1.jpg",
+    "alt": "Safe for the cat? Moth Orchid: Yes. The ASPCA lists moth orchids as non-toxic to cats and dogs. Source: ASPCA."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 52,
@@ -939,21 +939,17 @@
  {
   "order": 54,
   "dueAt": "2027-01-08T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 46,
+  "kind": "photo",
+  "ref": "photo-04-bed-evening",
   "type": "post",
-  "text": "Bulb season trivia. 🌷\n\nTrue or false? The bulb sold as amaryllis is really a Hippeastrum. 🤔\n\nPick one before you swipe 👇\n\nSal does the asking in Growing Places. A wrong answer still teaches you something. Find it on the App Store, link in bio. No ads ✨\n\nSource: UW-Madison Extension.\n\n#houseplants #plantfacts #amaryllis #cozygames",
+  "text": "Just one more customer. (Famous last words.) 🌙\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #cozygaming #iphonegames",
   "media": [
    {
-    "file": "posts/046-true-or-false-amaryllis-name/1.jpg",
-    "alt": "True or false? The bulb sold as amaryllis is really a Hippeastrum."
-   },
-   {
-    "file": "posts/046-true-or-false-amaryllis-name/2.jpg",
-    "alt": "True. True amaryllis are a different plant, from South Africa. Source: UW-Madison Extension."
+    "file": "photos-feed/04-bed-evening.jpg",
+    "alt": "A young man in a grey hoodie lies in bed with a sleeping tabby cat, holding a phone that shows the game in the warm light of a bedside lamp."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 55,
@@ -1000,17 +996,21 @@
  {
   "order": 57,
   "dueAt": "2027-01-10T07:30:00+11:00",
-  "kind": "photo",
-  "ref": "photo-08-wide-room",
+  "kind": "pixel",
+  "ref": 26,
   "type": "post",
-  "text": "Plenty of room for one more. 🪴\n\nFree to start, no ads. App Store link in bio 🌱\n\n#cozygames #cozyhome #houseplants",
+  "text": "For the fern people. 🌿\n\nTrue or false? A maidenhair fern likes to dry out between drinks. 🤔\n\nPick one before you swipe 👇\n\nSal asks these over the counter in Growing Places, and a wrong guess costs you nothing. Find it on the App Store, link in bio. No ads ✨\n\nSource: NC State Extension.\n\n#houseplants #plantfacts #maidenhairfern #cozygames",
   "media": [
    {
-    "file": "photos-feed/08-wide-room.jpg",
-    "alt": "A wide view of a living room crowded with plants, a tall window and shelves, with a small figure in an armchair looking at a phone under a warm lamp."
+    "file": "posts/026-true-or-false-maidenhair-dry/1.jpg",
+    "alt": "True or false? A maidenhair fern likes to dry out between drinks."
+   },
+   {
+    "file": "posts/026-true-or-false-maidenhair-dry/2.jpg",
+    "alt": "False. Its roots should never be allowed to dry out. Source: NC State Extension."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 58,
@@ -1053,32 +1053,32 @@
  {
   "order": 60,
   "dueAt": "2027-01-11T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 37,
+  "kind": "photo",
+  "ref": "photo-12-two-friends",
   "type": "post",
-  "text": "Elegant, and allowed near the cat. 😺\n\nIs moth orchid safe for the cat? Yes. 😺\n\nThe ASPCA lists moth orchids as non-toxic to cats and dogs.\n\nMoss is the shop cat in Growing Places, so this question comes up a lot 🐾 It's on the App Store, no ads. Link in bio 🌿\n\nSources: ASPCA.\n\n#catsafeplants #houseplants #mothorchid #cozygames",
+  "text": "Friends help you branch out. 🌥️\n\nFree to start, no ads. App Store link in bio 🌱\n\n#cozygames #iphonegames #indiegames",
   "media": [
    {
-    "file": "posts/037-safe-for-the-cat-moth-orchid/1.jpg",
-    "alt": "Safe for the cat? Moth Orchid: Yes. The ASPCA lists moth orchids as non-toxic to cats and dogs. Source: ASPCA."
+    "file": "photos-feed/12-two-friends.jpg",
+    "alt": "Two friends in a yellow raincoat and a charcoal jumper sit close on a park bench, laughing as they look at one phone showing the game."
    }
   ],
-  "ai": false
+  "ai": true
  },
  {
   "order": 61,
   "dueAt": "2027-01-12T07:30:00+11:00",
-  "kind": "photo",
-  "ref": "photo-11-still-life",
+  "kind": "pixel",
+  "ref": 17,
   "type": "post",
-  "text": "Sharp wit, soft light. 🌵\n\nGrowing Places is a little plant shop game I make. Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #houseplants #windowsill",
+  "text": "Moss has inspected the prayer plant. 🐱\n\nSafe for the cat? Prayer plant: yes. 😺\n\nThe ASPCA lists 'prayer plant' (filed under Calathea insignis) as non-toxic to cats and dogs.\n\nMoss runs the shop floor in Growing Places and checks the shelves, so we do too 🐱 Free to start, no ads. App Store link in bio 🌱\n\nSources: ASPCA; UF/IFAS Extension.\n\n#petsafeplants #prayerplant #houseplants #cozygames",
   "media": [
    {
-    "file": "photos-feed/11-still-life.jpg",
-    "alt": "A phone showing the Growing Places title screen leans against a stack of books on a sunny windowsill, with a cactus, a string of pearls and a snake plant in terracotta pots."
+    "file": "posts/017-safe-for-the-cat-prayer-plant/1.jpg",
+    "alt": "Safe for the cat? Prayer Plant: Yes. The ASPCA lists 'prayer plant' (filed under Calathea insignis) as non-toxic to cats and dogs. Sources: ASPCA, UF/IFAS Extension."
    }
   ],
-  "ai": true
+  "ai": false
  },
  {
   "order": 62,
@@ -1121,26 +1121,14 @@
  {
   "order": 64,
   "dueAt": "2027-01-13T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 11,
+  "kind": "screens",
+  "ref": "screens-04-travel-and-show-day",
   "type": "post",
-  "text": "Say hello to your new favourite. 🪴\n\nThis is the spider plant (Chlorophytum comosum). 🍃\n\nSends out long arching stems tipped with baby plantlets. Pot one up and you've got a new plant. Those arching stems carry small white starry flowers before the plantlets appear. Brown leaf tips can come from fluoride or salts in tap water.\n\nLooking after one:\n☀️ Light: Bright, indirect light.\n💧 Water: When the top few centimetres of compost are dry.\n🐾 Pets: The ASPCA lists spider plants as non-toxic to cats and dogs.\n\nSources: RHS; UW-Madison Extension; UF/IFAS Extension; Plants of the World Online (Kew); ASPCA.\n\nThere's one on the shelf in Growing Places, if you'd like to practise on a pixel one first 🌿 On the App Store, no ads and no accounts. Link in bio 🪴\n\n#plantcare #spiderplant #houseplants #cozygames",
+  "text": "Pack the cart. Take the long way round. 🗺️\n\nFree to start, no ads. App Store link in bio 🌱 Grow plants. Grow places.\n\n#cozygames #iphonegames #indiegames",
   "media": [
    {
-    "file": "posts/011-plant-spider-plant/1.jpg",
-    "alt": "Pixel art of a spider plant in its pot, under the heading Plant of the week: Spider Plant (Chlorophytum comosum). Easy to grow new plants from."
-   },
-   {
-    "file": "posts/011-plant-spider-plant/2.jpg",
-    "alt": "Three pixel art spider plant plants in a row: a sprout, a young plant and a full grown one. Sends out long arching stems tipped with baby plantlets. Pot one up and you've got a new plant. Source: RHS."
-   },
-   {
-    "file": "posts/011-plant-spider-plant/3.jpg",
-    "alt": "A pixel art spider plant beside two facts about it. Those arching stems carry small white starry flowers before the plantlets appear. Source: UW-Madison Extension. Brown leaf tips can come from fluoride or salts in tap water. Source: UW-Madison Extension."
-   },
-   {
-    "file": "posts/011-plant-spider-plant/4.jpg",
-    "alt": "Spider Plant care. Light: Bright, indirect light. Water: When the top few centimetres of compost are dry. Native to: Tropical and southern Africa. Pets: The ASPCA lists spider plants as non-toxic to cats and dogs. Sources: RHS, UF/IFAS Extension, Plants of the World Online (Kew), ASPCA."
+    "file": "screens/04-travel-and-show-day.jpg",
+    "alt": "Two phone screenshots of Growing Places: the globe of towns, and the Show Day screen."
    }
   ],
   "ai": false
@@ -4685,13 +4673,25 @@
   "order": 247,
   "dueAt": "2027-04-15T07:30:00+10:00",
   "kind": "pixel",
-  "ref": 49,
+  "ref": 11,
   "type": "post",
-  "text": "💌 Greetings from Sunnybottom. 1800 people. Bring a hat.\n\nSunnybottom likes a plant that takes some direct sun.\n\nTown three of nine in Growing Places 🗺️ Find it on the App Store, link in bio. No ads ✨\n\n#cozygames #iphonegames #indiegames #houseplants",
+  "text": "Say hello to your new favourite. 🪴\n\nThis is the spider plant (Chlorophytum comosum). 🍃\n\nSends out long arching stems tipped with baby plantlets. Pot one up and you've got a new plant. Those arching stems carry small white starry flowers before the plantlets appear. Brown leaf tips can come from fluoride or salts in tap water.\n\nLooking after one:\n☀️ Light: Bright, indirect light.\n💧 Water: When the top few centimetres of compost are dry.\n🐾 Pets: The ASPCA lists spider plants as non-toxic to cats and dogs.\n\nSources: RHS; UW-Madison Extension; UF/IFAS Extension; Plants of the World Online (Kew); ASPCA.\n\nThere's one on the shelf in Growing Places, if you'd like to practise on a pixel one first 🌿 On the App Store, no ads and no accounts. Link in bio 🪴\n\n#plantcare #spiderplant #houseplants #cozygames",
   "media": [
    {
-    "file": "posts/049-postcard-sunnybottom/1.jpg",
-    "alt": "A pixel art postcard from Sunnybottom showing its town square. 1800 people. Bring a hat. Town three of nine."
+    "file": "posts/011-plant-spider-plant/1.jpg",
+    "alt": "Pixel art of a spider plant in its pot, under the heading Plant of the week: Spider Plant (Chlorophytum comosum). Easy to grow new plants from."
+   },
+   {
+    "file": "posts/011-plant-spider-plant/2.jpg",
+    "alt": "Three pixel art spider plant plants in a row: a sprout, a young plant and a full grown one. Sends out long arching stems tipped with baby plantlets. Pot one up and you've got a new plant. Source: RHS."
+   },
+   {
+    "file": "posts/011-plant-spider-plant/3.jpg",
+    "alt": "A pixel art spider plant beside two facts about it. Those arching stems carry small white starry flowers before the plantlets appear. Source: UW-Madison Extension. Brown leaf tips can come from fluoride or salts in tap water. Source: UW-Madison Extension."
+   },
+   {
+    "file": "posts/011-plant-spider-plant/4.jpg",
+    "alt": "Spider Plant care. Light: Bright, indirect light. Water: When the top few centimetres of compost are dry. Native to: Tropical and southern Africa. Pets: The ASPCA lists spider plants as non-toxic to cats and dogs. Sources: RHS, UF/IFAS Extension, Plants of the World Online (Kew), ASPCA."
    }
   ],
   "ai": false
