@@ -1083,18 +1083,15 @@
  {
   "order": 62,
   "dueAt": "2027-01-12T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 52,
-  "type": "post",
-  "text": "A sunny corner with room to spare. ☀️\n\nNew customer 🛍️ \"A bright, sunny corner that needs something big and bold.\"\n\nWhich one goes in the bag? Banana plant, nerve plant or pothos? Swipe when you've decided 👀\n\nIn Growing Places you match each customer with a plant that suits them. Get it right and they tip. On the App Store, no ads and no accounts. Link in bio 🪴\n\nSources: RHS; NC State Extension.\n\n#houseplants #bananaplant #plantlover #cozygames",
+  "kind": "reel",
+  "ref": "reels/o",
+  "type": "reel",
+  "text": "Best seat in the shop is the one by the window. 🐱\n\nEvery town in Growing Places has its own street outside: barrows of pots in Pottsworth, gumboots in Dampton-on-Drizzle, and a cat on the wall in Mewcastle who will move when it suits.\n\nFind it on the App Store for iPhone, link in bio. No ads ✨\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "posts/052-customer-sunny-big-1/1.jpg",
-    "alt": "Pixel art of a customer in the plant shop saying: \"A bright, sunny corner that needs something big and bold.\" Three plants on the shelf: Banana plant, Nerve plant and Pothos. What would you sell them?"
-   },
-   {
-    "file": "posts/052-customer-sunny-big-1/2.jpg",
-    "alt": "The answer: Banana plant. Takes some direct sun. Big, show-off leaves. Source: RHS. Nerve plant: bright, indirect light; no direct sun. Source: RHS. Pothos: bright, indirect light; copes with a dim room (the gold splashes may fade). Source: NC State Extension."
+    "file": "videos/32-people-watching/video.mp4",
+    "coverAt": 5.0,
+    "cover": "videos/32-people-watching/cover.jpg"
    }
   ],
   "ai": false
@@ -1698,18 +1695,15 @@
  {
   "order": 94,
   "dueAt": "2027-01-28T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 110,
-  "type": "post",
-  "text": "Shop talk. 💰\n\nTrue or false? Jade plants are also called money plants. 🤔\n\nTake a guess, then swipe 🌿\n\nSal does the asking in Growing Places. A wrong answer still teaches you something. Free to start, no ads. App Store link in bio 🌱\n\nSource: UW-Madison Extension.\n\n#plantfacts #jadeplant #houseplants #cozygames",
+  "kind": "reel",
+  "ref": "reels/q",
+  "type": "reel",
+  "text": "Location, location, basement. 🪨\n\nCoober Peaty, the fifth town in Growing Places: 1500 people, mostly downstairs. They like a plant that copes with a dim room, so the Chinese evergreen does well.\n\nFind it on the App Store for iPhone, link in bio. No ads ✨\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "posts/110-true-or-false-jade-money/1.jpg",
-    "alt": "True or false? Jade plants are also called money plants."
-   },
-   {
-    "file": "posts/110-true-or-false-jade-money/2.jpg",
-    "alt": "True. Money plant or money tree. Fitting, for a shop. Source: UW-Madison Extension."
+    "file": "videos/33-the-plant-shop-underground/video.mp4",
+    "coverAt": 1.4,
+    "cover": "videos/33-the-plant-shop-underground/cover.jpg"
    }
   ],
   "ai": false
@@ -2469,14 +2463,15 @@
  {
   "order": 134,
   "dueAt": "2027-02-17T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 85,
-  "type": "post",
-  "text": "A ponytail the cat can bat. 😺\n\nSafe for the cat? Ponytail palm: yes. 😺\n\nThe ASPCA lists ponytail palms as non-toxic to cats and dogs.\n\nMoss runs the shop floor in Growing Places and checks the shelves, so we do too 🐱 Free to start, no ads. App Store link in bio 🌱\n\nSources: ASPCA.\n\n#petsafeplants #ponytailpalm #houseplants #cozygames",
+  "kind": "reel",
+  "ref": "reels/n",
+  "type": "reel",
+  "text": "Moving day. Mind the monstera. 🛒\n\nWhen a shop in Growing Places has outgrown its town, Uncle Marc packs everything on the cart, the cat included. This time it is off to Petaldam: 5200 people, and twice as many bicycles.\n\nOn the App Store for iPhone. No ads. Link in bio 🪴\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "posts/085-safe-for-the-cat-ponytail-palm/1.jpg",
-    "alt": "Safe for the cat? Ponytail Palm: Yes. The ASPCA lists ponytail palms as non-toxic to cats and dogs. Source: ASPCA."
+    "file": "videos/34-moving-day/video.mp4",
+    "coverAt": 9.2,
+    "cover": "videos/34-moving-day/cover.jpg"
    }
   ],
   "ai": false
@@ -2697,18 +2692,15 @@
  {
   "order": 146,
   "dueAt": "2027-02-23T19:00:00+11:00",
-  "kind": "pixel",
-  "ref": 159,
-  "type": "post",
-  "text": "Names are funny things. 🌿\n\nStreptocarpus, the Cape primrose's botanical name, means 'twisted fruit'. True or false? 🤔\n\nPick one before you swipe 👇\n\nSal asks these over the counter in Growing Places, and a wrong guess costs you nothing. Find it on the App Store, link in bio. No ads ✨ Grow plants. Grow places. 🌱\n\nSource: SANBI PlantZAfrica.\n\n#houseplants #plantfacts #capeprimrose #cozygames",
+  "kind": "reel",
+  "ref": "reels/p",
+  "type": "reel",
+  "text": "Home again, home again. 🌍\n\nHowever far the cart has gone in Growing Places, it can always turn round. The shop in Little Dibbling is just as you left it: 813 people and two cats.\n\nIt's on the App Store for iPhone, with no ads. Link in bio 🌿\n\n#cozygames #cozygaming #iphonegames #houseplants",
   "media": [
    {
-    "file": "posts/159-true-or-false-cape-twisted/1.jpg",
-    "alt": "True or false? Streptocarpus, the Cape primrose's botanical name, means 'twisted fruit'."
-   },
-   {
-    "file": "posts/159-true-or-false-cape-twisted/2.jpg",
-    "alt": "True. Its seed pods are wound in a spiral. Source: SANBI PlantZAfrica."
+    "file": "videos/35-the-way-home/video.mp4",
+    "coverAt": 5.0,
+    "cover": "videos/35-the-way-home/cover.jpg"
    }
   ],
   "ai": false
@@ -4692,6 +4684,78 @@
    {
     "file": "posts/011-plant-spider-plant/4.jpg",
     "alt": "Spider Plant care. Light: Bright, indirect light. Water: When the top few centimetres of compost are dry. Native to: Tropical and southern Africa. Pets: The ASPCA lists spider plants as non-toxic to cats and dogs. Sources: RHS, UF/IFAS Extension, Plants of the World Online (Kew), ASPCA."
+   }
+  ],
+  "ai": false
+ },
+ {
+  "order": 248,
+  "dueAt": "2027-04-15T19:00:00+10:00",
+  "kind": "pixel",
+  "ref": 52,
+  "type": "post",
+  "text": "A sunny corner with room to spare. ☀️\n\nNew customer 🛍️ \"A bright, sunny corner that needs something big and bold.\"\n\nWhich one goes in the bag? Banana plant, nerve plant or pothos? Swipe when you've decided 👀\n\nIn Growing Places you match each customer with a plant that suits them. Get it right and they tip. On the App Store, no ads and no accounts. Link in bio 🪴\n\nSources: RHS; NC State Extension.\n\n#houseplants #bananaplant #plantlover #cozygames",
+  "media": [
+   {
+    "file": "posts/052-customer-sunny-big-1/1.jpg",
+    "alt": "Pixel art of a customer in the plant shop saying: \"A bright, sunny corner that needs something big and bold.\" Three plants on the shelf: Banana plant, Nerve plant and Pothos. What would you sell them?"
+   },
+   {
+    "file": "posts/052-customer-sunny-big-1/2.jpg",
+    "alt": "The answer: Banana plant. Takes some direct sun. Big, show-off leaves. Source: RHS. Nerve plant: bright, indirect light; no direct sun. Source: RHS. Pothos: bright, indirect light; copes with a dim room (the gold splashes may fade). Source: NC State Extension."
+   }
+  ],
+  "ai": false
+ },
+ {
+  "order": 249,
+  "dueAt": "2027-04-16T07:30:00+10:00",
+  "kind": "pixel",
+  "ref": 110,
+  "type": "post",
+  "text": "Shop talk. 💰\n\nTrue or false? Jade plants are also called money plants. 🤔\n\nTake a guess, then swipe 🌿\n\nSal does the asking in Growing Places. A wrong answer still teaches you something. Free to start, no ads. App Store link in bio 🌱\n\nSource: UW-Madison Extension.\n\n#plantfacts #jadeplant #houseplants #cozygames",
+  "media": [
+   {
+    "file": "posts/110-true-or-false-jade-money/1.jpg",
+    "alt": "True or false? Jade plants are also called money plants."
+   },
+   {
+    "file": "posts/110-true-or-false-jade-money/2.jpg",
+    "alt": "True. Money plant or money tree. Fitting, for a shop. Source: UW-Madison Extension."
+   }
+  ],
+  "ai": false
+ },
+ {
+  "order": 250,
+  "dueAt": "2027-04-16T19:00:00+10:00",
+  "kind": "pixel",
+  "ref": 85,
+  "type": "post",
+  "text": "A ponytail the cat can bat. 😺\n\nSafe for the cat? Ponytail palm: yes. 😺\n\nThe ASPCA lists ponytail palms as non-toxic to cats and dogs.\n\nMoss runs the shop floor in Growing Places and checks the shelves, so we do too 🐱 Free to start, no ads. App Store link in bio 🌱\n\nSources: ASPCA.\n\n#petsafeplants #ponytailpalm #houseplants #cozygames",
+  "media": [
+   {
+    "file": "posts/085-safe-for-the-cat-ponytail-palm/1.jpg",
+    "alt": "Safe for the cat? Ponytail Palm: Yes. The ASPCA lists ponytail palms as non-toxic to cats and dogs. Source: ASPCA."
+   }
+  ],
+  "ai": false
+ },
+ {
+  "order": 251,
+  "dueAt": "2027-04-17T07:30:00+10:00",
+  "kind": "pixel",
+  "ref": 159,
+  "type": "post",
+  "text": "Names are funny things. 🌿\n\nStreptocarpus, the Cape primrose's botanical name, means 'twisted fruit'. True or false? 🤔\n\nPick one before you swipe 👇\n\nSal asks these over the counter in Growing Places, and a wrong guess costs you nothing. Find it on the App Store, link in bio. No ads ✨ Grow plants. Grow places. 🌱\n\nSource: SANBI PlantZAfrica.\n\n#houseplants #plantfacts #capeprimrose #cozygames",
+  "media": [
+   {
+    "file": "posts/159-true-or-false-cape-twisted/1.jpg",
+    "alt": "True or false? Streptocarpus, the Cape primrose's botanical name, means 'twisted fruit'."
+   },
+   {
+    "file": "posts/159-true-or-false-cape-twisted/2.jpg",
+    "alt": "True. Its seed pods are wound in a spiral. Source: SANBI PlantZAfrica."
    }
   ],
   "ai": false
